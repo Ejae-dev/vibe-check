@@ -1,0 +1,35 @@
+{
+  "name": "vibe-check",
+  "version": "1.0.0",
+  "description": "security linter for vibe-coded projects — catch what AI forgot",
+  "main": "dist/index.js",
+  "bin": {
+    "vibe-check": "dist/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "keywords": [
+    "security",
+    "linter",
+    "vibe-coding",
+    "ai",
+    "static-analysis",
+    "cli"
+  ],
+  "author": "ejae",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.2.0",
+    "typescript": "^5.3.0"
+  },
+  "files": [
+    "dist/**/*"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
